@@ -1,0 +1,9 @@
+openai==0.28.1
+SpeechRecognition==3.10.1
+gTTS==2.5.1
+pyttsx3==2.90
+pygame==2.5.2
+requests==2.31.0
+python-dotenv==1.0.0
+pytest==7.4.3
+wikipedia-api==0.6.0
